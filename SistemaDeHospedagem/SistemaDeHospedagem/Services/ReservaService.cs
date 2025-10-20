@@ -40,7 +40,7 @@ public class ReservaService
         
         if (DiasReservados >= 10)
         {
-            return (DiasReservados * Suite.ValorDiaria) * desconto;
+            return valor - (valor * desconto);
         }
 
         return valor;

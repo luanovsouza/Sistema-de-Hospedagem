@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaDeHospedagem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e67dc473615790bd524a6ea98ee0f273fb27fcb8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b620027d3291a0b42d2623e88af2b94839ad615")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaDeHospedagem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaDeHospedagem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
