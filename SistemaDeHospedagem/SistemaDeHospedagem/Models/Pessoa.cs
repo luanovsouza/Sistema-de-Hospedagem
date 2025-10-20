@@ -9,12 +9,17 @@ public class Pessoa
 
     public Pessoa()
     {
+        
     }
-
     public Pessoa(string? nome, string? sobrenome, string? cpf)
     {
         Nome = nome;
         Sobrenome = sobrenome;
         Cpf = cpf;
+    }
+
+    public override string ToString()
+    {
+        return $"{Nome}, {Sobrenome}, {Cpf}";
     }
 }
